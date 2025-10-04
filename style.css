@@ -1,0 +1,16 @@
+body {
+    font-family: sans-serif;
+    background-color: #ffcdfc; /* soft background color */
+    margin: 0;
+    padding: 20px;
+}
+
+/* Change heading text color to blue */
+h1 {
+    color: blue;
+}
+
+/* Set paragraph spacing */
+p {
+    margin-bottom: 15px;
+}
