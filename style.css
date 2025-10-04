@@ -1,16 +1,17 @@
-body {
-    font-family: sans-serif;
-    background-color: #ffcdfc; /* soft background color */
-    margin: 0;
-    padding: 20px;
+body { /* Mengatur seluruh tampilan halaman, termasuk font dan warna latar belakang. */
+    font-family: sans-serif; /* atur jenis font yang diinginkan */
+    background-color: #ffcdfc; /* atur warna background */
+    margin: 0; /* atur margin */
+    padding: 20px; /* atur padding */
 }
 
-/* Change heading text color to blue */
+
+/* ubah warna text pada heading menjadi biru */
 h1 {
     color: blue;
 }
 
-/* Set paragraph spacing */
+/* atur spasi paragraf */
 p {
     margin-bottom: 15px;
 }
